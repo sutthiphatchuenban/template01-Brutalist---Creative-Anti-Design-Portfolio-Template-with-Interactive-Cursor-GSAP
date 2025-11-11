@@ -1,0 +1,17 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="32" height="32" fill="#0a0a0a"/>
+  
+  <!-- Brutal B Letter -->
+  <text x="6" y="22" font-family="monospace" font-size="16" font-weight="bold" fill="#00ff41">B</text>
+  
+  <!-- Accent squares for brutal effect -->
+  <rect x="18" y="4" width="3" height="3" fill="#00ff41"/>
+  <rect x="22" y="8" width="2" height="2" fill="#ffffff"/>
+  <rect x="24" y="4" width="2" height="2" fill="#00ff41"/>
+  <rect x="20" y="12" width="2" height="2" fill="#ffffff"/>
+  <rect x="26" y="10" width="2" height="2" fill="#00ff41"/>
+  
+  <!-- Border effect -->
+  <rect x="1" y="1" width="30" height="30" fill="none" stroke="#00ff41" stroke-width="1"/>
+</svg>
